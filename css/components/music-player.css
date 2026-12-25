@@ -1,0 +1,23 @@
+.music-player {
+  display: flex;
+  position: fixed;
+  z-index: 20;
+  right: 1rem;
+  bottom: 1rem;
+  align-items: center;
+  gap: 0.65rem;
+  border: 1px solid rgb(213 184 121 / 55%);
+  border-radius: 999px;
+  background: rgb(255 253 248 / 94%);
+  box-shadow: var(--shadow-soft);
+  padding: 0.45rem 0.65rem;
+}
+
+.music-player button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-wine);
+  color: var(--color-white);
+}

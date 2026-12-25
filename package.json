@@ -1,0 +1,23 @@
+{
+  "name": "projetonatal",
+  "version": "1.0.0",
+  "description": "Album digital interativo implementado como front-end estático em HTML, CSS e JavaScript Vanilla.",
+  "main": "index.js",
+  "scripts": {
+    "serve": "npx http-server . -p 4173 -c-1",
+    "check": "node --check js/main.js && node --check js/core/state.js && node --check js/core/navigation.js && node --check js/core/event-manager.js && node --check js/components/cover.js && node --check js/components/introduction.js && node --check js/components/countdown.js && node --check js/components/snow.js && node --check js/components/album.js && node --check js/components/ending.js && node --check js/components/music-player.js && node --check js/components/page-renderer.js && node --check js/services/page-flip.js && node --check js/services/audio-manager.js && node --check js/services/image-loader.js && node --check js/utils/validation.js && node --check js/utils/accessibility.js",
+    "test": "node tests/validation.js",
+    "test:prototype": "node tests/prototype.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "page-flip": "2.0.7"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "playwright": "^1.57.0"
+  }
+}

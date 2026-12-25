@@ -1,0 +1,123 @@
+.album-stage {
+  display: grid;
+  min-height: 72vh;
+  place-items: center;
+}
+
+.album-page {
+  position: relative;
+  aspect-ratio: var(--page-ratio);
+  overflow: hidden;
+  background: var(--color-paper);
+  box-shadow: var(--shadow-page);
+}
+
+.album-spine {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2.2rem;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgb(47 41 37 / 18%), transparent);
+  pointer-events: none;
+}
+
+.prototype-book {
+  background: var(--color-paper);
+  box-shadow: var(--shadow-book);
+}
+
+.prototype-page {
+  overflow: hidden;
+  border: 1px solid rgb(47 41 37 / 12%);
+  background:
+    radial-gradient(circle at 20% 20%, rgb(255 255 255 / 45%) 0 0.12rem, transparent 0.14rem),
+    var(--color-paper);
+  background-size: 1.25rem 1.25rem;
+  color: var(--color-ink);
+}
+
+.page-content {
+  display: grid;
+  height: 100%;
+  place-content: center;
+  gap: 1rem;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  text-align: center;
+}
+
+.page-content h2 {
+  color: var(--color-gold);
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+}
+
+.page-cover {
+  position: relative;
+  background:
+    linear-gradient(135deg, rgb(255 255 255 / 6%), transparent 38%),
+    var(--color-wine);
+  color: var(--color-white);
+}
+
+.page-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0.75rem;
+  border: 1px solid rgb(213 184 121 / 68%);
+  pointer-events: none;
+}
+
+.page-back {
+  background: var(--color-pine);
+  color: var(--color-white);
+}
+
+.prototype-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.prototype-controls button {
+  min-height: 44px;
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding: 0.65rem 1rem;
+}
+
+.placeholder-photo {
+  display: grid;
+  width: 100%;
+  min-height: 8rem;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  border: 0.45rem solid var(--color-white);
+  background: var(--color-kraft);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+@media (max-height: 560px) {
+  .album-experience {
+    height: calc(100vh - 2rem);
+    min-height: 0;
+    grid-template-rows: minmax(0, 1fr) auto;
+    align-content: stretch;
+  }
+
+  .album-stage {
+    width: min(100%, 60vh);
+    min-height: 0;
+    height: 100%;
+    margin-inline: auto;
+    overflow: hidden;
+  }
+}

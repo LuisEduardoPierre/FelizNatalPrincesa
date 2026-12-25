@@ -1,0 +1,29 @@
+:root {
+  --color-wine: #6f263d;
+  --color-pine: #234b38;
+  --color-gold: #d5b879;
+  --color-paper: #f3e9d5;
+  --color-kraft: #b98d70;
+  --color-ink: #2f2925;
+  --color-white: #fffdf8;
+
+  --font-title: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+
+  --shadow-book: 0 1.25rem 3.75rem rgb(47 41 37 / 24%);
+  --radius-page: 0.35rem;
+
+  --page-ratio: 3 / 4;
+  --shadow-soft: 0 0.5rem 1.25rem rgb(47 41 37 / 16%);
+  --shadow-page: 0 0.75rem 2.5rem rgb(47 41 37 / 22%);
+  --duration-page: 850ms;
+  --duration-bow: 700ms;
+  --easing-page: cubic-bezier(0.22, 0.61, 0.36, 1);
+}

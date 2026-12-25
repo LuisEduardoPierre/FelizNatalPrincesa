@@ -1,0 +1,21 @@
+.letter-page {
+  background:
+    linear-gradient(90deg, transparent 0 12%, rgb(185 141 112 / 16%) 12.2%, transparent 12.5%),
+    var(--color-paper);
+  color: var(--color-ink);
+}
+
+.letter-page .letter-message {
+  max-width: 24rem;
+  margin-inline: auto;
+  font-family: var(--font-hand);
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  line-height: 1.55;
+}
+
+.letter-page .letter-signature {
+  margin-top: 2rem;
+  font-family: var(--font-hand);
+  color: var(--color-wine);
+  text-align: right;
+}

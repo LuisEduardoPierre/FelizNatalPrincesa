@@ -1,0 +1,17 @@
+:root {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  line-height: 1.1;
+}
+
+.handwritten {
+  font-family: var(--font-hand);
+}

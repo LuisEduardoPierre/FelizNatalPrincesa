@@ -1,0 +1,29 @@
+.paper-tape {
+  position: absolute;
+  width: 5.5rem;
+  height: 1.35rem;
+  background: rgb(213 184 121 / 72%);
+  box-shadow: 0 0.1rem 0.25rem rgb(47 41 37 / 10%);
+  transform: rotate(-5deg);
+}
+
+.paper-tape--top-left {
+  top: 0.7rem;
+  left: -1.3rem;
+}
+
+.paper-tape--top-right {
+  top: 0.7rem;
+  right: -1.3rem;
+  transform: rotate(5deg);
+}
+
+.gold-spark {
+  width: 0.45rem;
+  height: 0.45rem;
+  background: var(--color-gold);
+  box-shadow:
+    1.5rem 1rem 0 var(--color-gold),
+    -1rem 2.2rem 0 var(--color-gold);
+  transform: rotate(45deg);
+}

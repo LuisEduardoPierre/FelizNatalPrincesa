@@ -1,0 +1,140 @@
+.prototype-shell {
+  display: grid;
+  width: min(72rem, 100%);
+  min-height: 100vh;
+  align-content: center;
+  gap: 1rem;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+.prototype-header,
+.prototype-events {
+  color: var(--color-white);
+  text-align: center;
+}
+
+.prototype-header p {
+  opacity: 0.82;
+}
+
+.book-stage {
+  display: grid;
+  min-height: 31rem;
+  place-items: center;
+  overflow: hidden;
+}
+
+.prototype-book {
+  background: var(--color-paper);
+  box-shadow: var(--shadow-book);
+}
+
+.prototype-page {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 20%, rgb(255 255 255 / 45%) 0 0.12rem, transparent 0.14rem),
+    var(--color-paper);
+  background-size: 1.25rem 1.25rem;
+  border: 1px solid rgb(47 41 37 / 12%);
+}
+
+.page-content {
+  display: grid;
+  height: 100%;
+  place-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.page-cover {
+  background: var(--color-wine);
+  color: var(--color-white);
+}
+
+.page-back {
+  background: var(--color-pine);
+  color: var(--color-white);
+}
+
+.cover-ribbon {
+  width: 4rem;
+  height: 4rem;
+  margin-inline: auto;
+  border: 0.5rem solid var(--color-gold);
+  border-radius: 50%;
+}
+
+.photo-page {
+  align-content: start;
+}
+
+.placeholder-photo {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  border: 0.45rem solid var(--color-white);
+  background: var(--color-kraft);
+  box-shadow: 0 0.35rem 0.8rem rgb(47 41 37 / 20%);
+  color: var(--color-white);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.prototype-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.prototype-controls button {
+  min-height: 44px;
+  border: 1px solid var(--color-gold);
+  border-radius: 999px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding: 0.65rem 1rem;
+}
+
+.prototype-controls button:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+#page-status {
+  min-width: 7rem;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.prototype-events {
+  max-height: 7rem;
+  overflow: auto;
+  border-top: 1px solid rgb(255 255 255 / 20%);
+  font-size: 0.875rem;
+}
+
+.prototype-events ul {
+  list-style: none;
+  padding: 0;
+}
+
+@media (max-width: 767px) {
+  .prototype-shell {
+    align-content: start;
+  }
+
+  .book-stage {
+    min-height: 65vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prototype-page {
+    transition: none;
+  }
+}
