@@ -121,19 +121,16 @@ antes da integração; estado antes de navegação e progresso.
 
 ## 7. Fase 6 --- Complementos
 
--   T036 Implementar gerenciador de áudio.
-
--   T037 Construir interface do player.
-
 -   T038 Integrar carta de encerramento.
 
 -   T039 Implementar contracapa e finalização.
 
 -   T040 Implementar opção de rever o álbum.
 
--   T041 Garantir independência do áudio em relação à navegação.
-
 Dependências: estado e navegação.
+
+T036, T037 e T041 foram removidas por solicitação do usuário; o projeto
+não inclui player nem reprodução de áudio.
 
 ## 8. Fase 7 --- Qualidade
 

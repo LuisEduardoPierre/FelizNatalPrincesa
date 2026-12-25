@@ -16,8 +16,7 @@ Camada de apresentação: HTML e CSS para estrutura e aparência.
 Camada de aplicação: JavaScript Vanilla para estado, navegação,
 renderização e interação.
 
-Camada de serviços: integração StPageFlip, carregamento de imagens e
-gerenciamento de áudio.
+Camada de serviços: integração StPageFlip e carregamento de imagens.
 
 Camada de dados: configuração local em JavaScript e assets locais.
 
@@ -27,14 +26,13 @@ christmas-memory/
 
 ├── index.html, README.md, SPECIFICATION.md, DECISIONS.md
 
-├── assets/images/{cover,memories,decorations}/, assets/fonts/,
-assets/music/christmas.mp3
+├── assets/images/{cover,memories,decorations}/, assets/fonts/
 
 ├──
 css/{reset.css,variables.css,typography.css,global.css,animations.css,responsive.css}
 
 ├──
-css/components/{cover.css,letter.css,album.css,pages.css,decorations.css,music-player.css}
+css/components/{cover.css,letter.css,album.css,pages.css,decorations.css}
 
 ├── js/main.js
 
@@ -43,9 +41,9 @@ css/components/{cover.css,letter.css,album.css,pages.css,decorations.css,music-p
 ├── js/core/{state.js,navigation.js,event-manager.js}
 
 ├──
-js/components/{cover.js,introduction.js,album.js,page-renderer.js,ending.js,music-player.js}
+js/components/{cover.js,introduction.js,album.js,page-renderer.js,ending.js}
 
-├── js/services/{page-flip.js,image-loader.js,audio-manager.js}
+├── js/services/{page-flip.js,image-loader.js}
 
 ├── js/utils/{device.js,validation.js,accessibility.js}
 
@@ -69,13 +67,9 @@ page-renderer.js: renderização dos modelos de página.
 
 ending.js: encerramento e contracapa.
 
-music-player.js: interface do áudio.
-
 page-flip.js: wrapper/adapter da StPageFlip.
 
 image-loader.js: carregamento e fallback de imagens.
-
-audio-manager.js: reprodução, pausa, retomada e erros.
 
 device.js: dimensões e orientação.
 
@@ -88,8 +82,6 @@ accessibility.js: recursos de acessibilidade.
 currentScreen: cover, opening, introduction, album, ending ou finished.
 
 book: isOpen, currentPage, totalPages e isAnimating.
-
-audio: isPlaying e isAvailable.
 
 viewport: orientation e mode.
 
@@ -165,7 +157,7 @@ comprometida.
 WebP preferencial.
 
 Metas indicativas: capa até 300 KB; foto até 400 KB; decoração até 100
-KB; HTML/CSS/JS até 250 KB sem biblioteca; áudio até 5 MB.
+KB; HTML/CSS/JS até 250 KB sem biblioteca.
 
 Carregar inicialmente a página atual e antecipar páginas vizinhas, sem
 baixar todas as fotos em resolução máxima.
@@ -176,11 +168,11 @@ Assets locais; evitar CDN.
 
 ## 10. Estratégia de testes e riscos
 
-Testes unitários: validação, estado, navegação, progresso, orientação,
-áudio e falha de imagem.
+Testes unitários: validação, estado, navegação, progresso, orientação e
+falha de imagem.
 
 Testes de integração: navegação + StPageFlip, progresso,
-álbum/encerramento, persistência do áudio e resize.
+álbum/encerramento e resize.
 
 Testes visuais: abertura, virada, fotos, legibilidade, sombras, capa
 rígida e pareamento ímpar/par.
@@ -189,7 +181,7 @@ Prioridade de navegadores: Chrome Android, Safari iOS e Chrome Desktop;
 Firefox, Edge e Safari macOS como cobertura complementar.
 
 Riscos: compatibilidade da biblioteca, clonagem DOM, mídia pesada,
-alinhamento, viradas simultâneas, áudio, resize e acessibilidade.
+alinhamento, viradas simultâneas, resize e acessibilidade.
 
 Mitigações: protótipo obrigatório, controles externos, compressão,
 fallback, bloqueio de flip e navegação alternativa.
@@ -207,7 +199,7 @@ fallback, bloqueio de flip e navegação alternativa.
 
 5.  Motor do álbum: modelos, dados, montagem, navegação e progresso.
 
-6.  Complementos: música, carta final, contracapa e reinício.
+6.  Complementos: carta final, contracapa e reinício.
 
 7.  Qualidade: responsividade, acessibilidade e performance.
 

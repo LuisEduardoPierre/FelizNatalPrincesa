@@ -5,8 +5,8 @@ CSS e JavaScript Vanilla.
 
 ## Estado atual
 
-As fases de fundação e protótipo técnico foram preparadas. A capa,
-o album completo e a musica dependem das próximas integrações.
+A aplicação inclui a abertura, o album e o encerramento. O projeto não
+inclui player nem reprodução de música.
 
 ## Executar localmente
 
@@ -19,7 +19,7 @@ não abra o arquivo diretamente por `file://`.
 - `css/`: estilos reset, tokens, tipografia e base global.
 - `js/config/`: configuração demonstrativa do album.
 - `js/main.js`: inicialização mínima da aplicação.
-- `assets/`: imagens, fontes e musica locais.
+- `assets/`: imagens e fontes locais.
 - `vendor/page-flip/`: bundle local da biblioteca nas fases seguintes.
 
 ## Personalização
@@ -66,8 +66,6 @@ O album esta configurado para exatamente 25 recordacoes.
 
 Os dados atuais sao placeholders. Substitua-os somente por conteudo real
 fornecido pelo usuario. Fotos devem ser armazenadas em `assets/images/memories/`.
-A musica opcional pode ser configurada em `assets/music/` e informada no campo
-`music.src`.
 
 ## Verificacoes
 

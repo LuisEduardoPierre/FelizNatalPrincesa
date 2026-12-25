@@ -52,9 +52,6 @@ após incorporar as tarefas adicionais e validar os marcos.
 -   A006 --- Imagens lentas: risco médio. Carregamento progressivo e
     fallback.
 
--   A007 --- Áudio interromper: risco médio. Isolar gerenciador de
-    áudio.
-
 -   A008 --- Animações e acessibilidade: risco médio. Respeitar
     movimento reduzido.
 
@@ -77,8 +74,6 @@ Gestos, botões e teclado: T031 e T044.
 
 Progresso: T032.
 
-Música opcional: T036--T041.
-
 Encerramento e reinício: T038--T040.
 
 Responsividade: T042--T043.
@@ -100,8 +95,6 @@ Todos os requisitos centrais possuem cobertura no backlog.
 -   T061: fallback de fontes.
 
 -   T062: experiência sem JavaScript ou com falha de inicialização.
-
--   T063: compatibilidade e falhas de áudio.
 
 -   T064: comportamento com conteúdo incompleto.
 

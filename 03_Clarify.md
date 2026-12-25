@@ -87,14 +87,8 @@ Preservar proporções de imagens verticais e horizontais.
 Permitir ajuste individual de enquadramento para evitar cortes de rostos
 ou elementos importantes.
 
-Áudio local e opcional.
-
-Player externo ao livro, discreto, com pausar e retomar.
-
-Não iniciar música automaticamente; iniciar somente após interação
-explícita.
-
-O estado da música deve persistir durante a navegação.
+O player e a reprodução de música foram removidos do escopo por
+solicitação do usuário.
 
 ## 6. Acessibilidade e responsividade
 
@@ -118,7 +112,7 @@ Manter DECISIONS.md como fonte de registro das decisões aprovadas.
 IDs propostos: DEC-001 identidade scrapbook; DEC-002 livro interativo;
 DEC-003 virada realista; DEC-004 desktop spread; DEC-005 mobile single
 page; DEC-006 decoração minimalista; DEC-007 capa com laço; DEC-008
-música opcional; DEC-009 15--20 recordações; DEC-010 stack front-end;
+player de música removido; DEC-009 15--20 recordações; DEC-010 stack front-end;
 DEC-011 modelos de páginas; DEC-012 StPageFlip; DEC-013 fotos
 locais/WebP; DEC-014 composições; DEC-015 áudio independente; DEC-016
 acessibilidade; DEC-017 responsividade.

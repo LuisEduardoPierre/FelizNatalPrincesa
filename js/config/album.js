@@ -28,7 +28,7 @@ const photoFiles = [
 
 export const albumConfig = {
   unlock: {
-    enabled: false,
+    enabled: true,
     date: "2026-12-25T00:00:00-03:00",
   },
   cover: {
@@ -58,9 +58,5 @@ export const albumConfig = {
   ending: {
     message: "Um semestre foi pouco ao seu lado, quero passar mais tempo contigo.",
     greeting: "Feliz Natal",
-  },
-  music: {
-    src: "",
-    title: "Musica opcional",
   },
 };

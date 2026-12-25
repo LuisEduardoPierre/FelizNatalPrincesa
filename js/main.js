@@ -5,7 +5,6 @@ import { createCover } from "./components/cover.js";
 import { createIntroduction } from "./components/introduction.js";
 import { createAlbum } from "./components/album.js";
 import { createEnding } from "./components/ending.js";
-import { createMusicPlayer } from "./components/music-player.js";
 import { validateAlbumConfig } from "./utils/validation.js";
 import { createCountdown } from "./components/countdown.js";
 import { startSnow } from "./components/snow.js";
@@ -24,10 +23,6 @@ function showIntroduction() {
   state.setAnimating(false);
   const introduction = createIntroduction(albumConfig.introduction, showAlbumPlaceholder);
   navigation.goTo("introduction", introduction);
-
-  if (!document.querySelector(".music-player")) {
-    document.body.append(createMusicPlayer(albumConfig.music.src, albumConfig.music.title));
-  }
 }
 
 function showAlbumPlaceholder() {

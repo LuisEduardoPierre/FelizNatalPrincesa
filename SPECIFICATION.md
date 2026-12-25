@@ -15,7 +15,7 @@ carta final e contracapa.
 - Quatro modelos: polaroid, double-photo, diary e memory.
 - Navegacao por gestos, botoes e teclado.
 - Desktop em dupla de paginas; mobile em pagina unica.
-- Musica opcional iniciada somente por interacao do usuario.
+- Sem player ou reproducao de audio.
 - Imagens locais com WebP preferencial e texto alternativo.
 - Movimento reduzido, foco visivel e fallbacks de falha.
 

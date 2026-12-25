@@ -74,12 +74,7 @@ introdução, encerramento ou contracapa.
 
 -   RF-13: Permitir reiniciar ou rever o álbum.
 
--   RF-14: Oferecer música opcional, com início apenas após interação,
-    pausa e retomada.
-
--   RF-15: Manter o estado do áudio independente da navegação.
-
--   RF-16: Tratar imagens ausentes sem interromper a experiência.
+-   RF-14: Tratar imagens ausentes sem interromper a experiência.
 
 ## 4. Requisitos não funcionais
 
@@ -107,7 +102,7 @@ introdução, encerramento ou contracapa.
 -   RNF-10: Animações devem priorizar transform e opacity quando
     possível.
 
--   RNF-11: Tratamento de falhas de áudio, imagens e motor de virada.
+-   RNF-11: Tratamento de falhas de imagens e motor de virada.
 
 -   RNF-12: Testes em navegadores mobile e desktop.
 
@@ -138,8 +133,8 @@ ordem definida.
 Em desktop, o livro deve apresentar duas páginas quando a largura
 permitir; em mobile, uma página por vez.
 
-A música não pode iniciar automaticamente.
+O projeto não inclui reprodução de áudio ou interface de player.
 
-É possível utilizar o livro sem gestos e sem áudio.
+É possível utilizar o livro sem gestos.
 
 Conteúdo pessoal não pode ser inventado pelo agente de desenvolvimento.

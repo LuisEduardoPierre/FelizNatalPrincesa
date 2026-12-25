@@ -14,8 +14,8 @@ front-end estático.
 Nome: Um Natal de Memórias.
 
 Descrição: experiência digital comemorativa de Natal apresentada como um
-álbum/livro interativo de recordações, com fotografias, cartas,
-animações delicadas e música opcional.
+álbum/livro interativo de recordações, com fotografias, cartas e
+animações delicadas.
 
 Objetivo: criar uma experiência afetiva, responsiva e fácil de
 personalizar, priorizando a apresentação das fotografias e das
@@ -27,7 +27,7 @@ Mobile-first: a experiência deve funcionar prioritariamente em
 smartphones, sem deixar de oferecer uma apresentação aprimorada em
 tablets e desktops.
 
-Privacidade e conteúdo local: fotografias, textos, fontes e áudio devem
+Privacidade e conteúdo local: fotografias, textos e fontes devem
 ser armazenados no próprio projeto. Não enviar conteúdo pessoal para
 serviços externos.
 
@@ -71,13 +71,11 @@ dados e assets.
 
 Centralizar a integração com StPageFlip em js/services/page-flip.js.
 
-Manter áudio independente do ciclo de vida e da navegação do livro.
-
 Manter os controles globais, como player e progresso, fora dos elementos
 de página que possam ser clonados pela biblioteca.
 
 Utilizar configuração em JavaScript para definir capa, introdução,
-recordações, encerramento e música.
+recordações e encerramento.
 
 ## 5. Qualidade e validação
 
@@ -90,8 +88,8 @@ especialmente Chrome Android e Safari iOS.
 Respeitar prefers-reduced-motion, foco visível, contraste, textos
 alternativos e navegação por teclado.
 
-Tratar falhas de carregamento de imagens, áudio e inicialização do motor
-de virada.
+Tratar falhas de carregamento de imagens e inicialização do motor de
+virada.
 
 Não avançar de fase sem validar os marcos definidos no plano.
 
