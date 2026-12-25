@@ -13,15 +13,31 @@ export function renderMemoryPage(memory) {
     page.append(tape);
   }
 
+  if (memory.sticker) {
+    page.classList.add("memory-page--has-sticker");
+    const sticker = document.createElement("img");
+    sticker.className = `holiday-sticker holiday-sticker--${memory.sticker.position}`;
+    sticker.src = `assets/images/decorations/${memory.sticker.image}`;
+    sticker.alt = "";
+    sticker.setAttribute("aria-hidden", "true");
+    sticker.draggable = false;
+    page.append(sticker);
+  }
+
+  const content = document.createElement("div");
+  content.className = "memory-content";
   const images = Array.isArray(memory.images) ? memory.images : [];
 
   if (memory.type === "double-photo" && images.length > 1) {
     const pair = document.createElement("div");
     pair.className = "memory-double-grid";
     images.forEach((image) => pair.append(createImageElement(image)));
-    page.append(pair);
+    content.append(pair);
   } else {
-    images.forEach((image) => page.append(createImageElement(image)));
+    if (memory.type === "double-photo") {
+      page.classList.add("memory-page--single-photo");
+    }
+    images.forEach((image) => content.append(createImageElement(image)));
   }
 
   const text = document.createElement("div");
@@ -40,13 +56,15 @@ export function renderMemoryPage(memory) {
   }
 
   if (memory.caption) {
+    page.classList.add("memory-page--has-caption");
     const caption = document.createElement("p");
     caption.className = "memory-quote";
     caption.textContent = memory.caption;
     text.append(caption);
   }
 
-  page.append(text);
+  content.append(text);
+  page.append(content);
   return page;
 }
 
@@ -65,14 +83,6 @@ export function mountPhysicalPages(memories, coverTitle) {
   pages.push(frontCover);
 
   memories.forEach((memory) => pages.push(renderMemoryPage(memory)));
-
-  if (pages.length % 2 === 0) {
-    const filler = document.createElement("article");
-    filler.className = "prototype-page memory-page";
-    filler.dataset.density = "soft";
-    filler.innerHTML = "<div class='page-content'><span class='gold-spark' aria-hidden='true'></span><p>Pagina decorativa sem fotografia</p></div>";
-    pages.push(filler);
-  }
 
   const ending = document.createElement("article");
   ending.className = "prototype-page letter-page";

@@ -34,6 +34,16 @@ const captionsByMemoryIndex = new Map([
   [24, "Feliz natal minha princesa, estou com saudade, espero poder te ver logo"],
 ]);
 
+const stickersByMemoryIndex = new Map([
+  [0, { image: "sticker-holly.svg", position: "top-right" }],
+  [4, { image: "sticker-ornament.svg", position: "top-left" }],
+  [9, { image: "sticker-tree.svg", position: "top-right" }],
+  [20, { image: "sticker-tree.svg", position: "top-left" }],
+  [15, { image: "sticker-candy-cane.svg", position: "top-right" }],
+  [22, { image: "sticker-holly.svg", position: "top-right" }],
+  [23, { image: "sticker-ornament.svg", position: "top-left" }],
+]);
+
 export const albumConfig = {
   unlock: {
     enabled: true,
@@ -58,10 +68,11 @@ export const albumConfig = {
         src: `assets/images/memories/${fileName}`,
         alt: `Fotografia da recordacao ${index + 1}`,
         position: "center",
-        fit: "cover",
+        fit: "contain",
       },
     ],
     decoration: index % 3 === 0 ? "tape" : null,
+    sticker: stickersByMemoryIndex.get(index) || null,
   })),
   ending: {
     message: "Um semestre foi pouco ao seu lado, quero passar mais tempo contigo.",
