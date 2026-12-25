@@ -26,6 +26,14 @@ const photoFiles = [
   "Foto26.jpeg",
 ];
 
+const captionsByMemoryIndex = new Map([
+  [2, "Fico feliz de compartilhar esse semestre contigo"],
+  [7, "Fizemos muitas coisas juntos"],
+  [12, "Saímos bastante, bebemos, dançamos"],
+  [18, "Quero te desejar um feliz natal, não só porque hoje é especial, mas porque você me fez feliz nesse tempo que estamos saindo"],
+  [24, "Feliz natal minha princesa, estou com saudade, espero poder te ver logo"],
+]);
+
 export const albumConfig = {
   unlock: {
     enabled: true,
@@ -43,7 +51,7 @@ export const albumConfig = {
     id: `memory-${String(index + 1).padStart(2, "0")}`,
     type: ["polaroid", "double-photo", "diary", "memory"][index % 4],
     title: "",
-    caption: "",
+    caption: captionsByMemoryIndex.get(index) || "",
     date: null,
     images: [
       {

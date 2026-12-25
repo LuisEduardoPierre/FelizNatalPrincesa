@@ -41,6 +41,7 @@ export function renderMemoryPage(memory) {
 
   if (memory.caption) {
     const caption = document.createElement("p");
+    caption.className = "memory-quote";
     caption.textContent = memory.caption;
     text.append(caption);
   }
